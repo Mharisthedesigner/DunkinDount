@@ -1,0 +1,79 @@
+/*---------------------Roots-----------------*/
+
+:root {
+    ---orange: #EF6A00;
+    ---white: #ffffff;
+    ---Pink: #BB3760;
+    ---black: #222222;
+    ---border: #e5e5e5;
+    ---LightYellow: #FEF2EC;
+    ---LightsYellow: #FFEEE4;
+}
+
+/*---------------------Roots-----------------*/
+
+
+
+.dountslider {
+    position: relative;
+    background: var(---LightsYellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0px 0px;
+}
+
+.scroll-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.scroll-slider {
+    display: flex;
+    gap: 100px;
+    padding: 10px 0px;
+    will-change: transform;
+    transition: transform 0.5s linear;
+}
+
+.scroll-slider .slide {
+    flex: 0 0 auto;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-slider .slide img {
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width:690px) {
+    .scroll-slider .slide {
+        width: 50px;
+        height: 50px;
+    }
+
+}
+
+@media (max-width:550px) {
+    .scroll-slider {
+        display: flex;
+        gap: 50px;
+        padding: 10px 0px;
+        will-change: transform;
+        transition: transform 0.5s linear;
+    }
+
+}
+
+@media (max-width:550px) {
+    .scroll-slider {
+        gap: 30px;
+        padding: 10px 0px;
+    }
+
+}
